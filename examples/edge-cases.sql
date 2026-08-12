@@ -1,0 +1,10 @@
+DELETE FROM users
+WHERE 1 = 1;
+
+SELECT *
+FROM users
+LIMIT 1000000000;
+
+UPDATE users
+SET role = 'ADMIN'
+WHERE email LIKE '%';
